@@ -1,0 +1,11 @@
+{
+  "version":"2.0.0","immutable":true,"units":"centimeters","note":"Approved placement manifest; do not add, remove, relocate, resize or rotate furniture.",
+  "items":[
+    {"id":"BANQ_01","type":"banquette_group","positionCm":[-560,120],"rotationDeg":0,"count":3,"tableCm":[60,60,75]},
+    {"id":"WINDOW_01","type":"window_two_top","positionCm":[-655,20],"rotationDeg":90,"count":4,"tableCm":[60,60,75]},
+    {"id":"DINING_01","type":"dining_120x60","positionCm":[-320,-290],"rotationDeg":-6,"count":2,"tableCm":[120,60,75]},
+    {"id":"COMMUNAL_01","type":"communal_180x100","positionCm":[90,-345],"rotationDeg":0,"count":1,"tableCm":[180,100,75]},
+    {"id":"LOUNGE_01","type":"lounge_pair","positionCm":[440,-315],"rotationDeg":-24,"count":1,"tableDiameterCm":50},
+    {"id":"FACADE_01","type":"facade_two_top","positionCm":[610,-70],"rotationDeg":72,"count":4,"tableCm":[60,60,75]}
+  ]
+}

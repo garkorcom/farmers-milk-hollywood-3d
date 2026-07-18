@@ -1,0 +1,41 @@
+{
+  "$schema":"./config.schema.json",
+  "project":"Farmer’s Milk Hollywood V2",
+  "units":"meters",
+  "displayUnits":"centimeters",
+  "sourceAreaM2":159.31,
+  "dimensionalStatus":"CONCEPT DIMENSIONS / VERIFY ON SITE",
+  "shell":{"height":3.25,"wallThickness":0.18,"polygon":[[-7.8,-5.0],[-7.8,4.7],[4.9,4.7],[4.9,3.7],[6.7,3.7],[6.7,2.0],[7.7,2.0],[7.7,-1.2],[7.15,-1.2],[6.8,-2.15],[5.8,-3.35],[3.75,-4.85],[1.5,-4.85],[1.15,-5.65],[-1.15,-5.65],[-1.4,-4.95],[-6.9,-4.95]]},
+  "openings":[
+    {"id":"D_ENTRY","kind":"door","segment":13,"offset":0.18,"width":1.80,"height":2.35,"swing":"in","hinge":"left"},
+    {"id":"D_SERVICE","kind":"door","segment":1,"offset":0.92,"width":1.05,"height":2.20,"swing":"in","hinge":"right"},
+    {"id":"W_FACADE_01","kind":"window","segment":9,"offset":0.50,"width":1.25,"height":2.35,"sill":0.25},
+    {"id":"W_FACADE_02","kind":"window","segment":10,"offset":0.50,"width":1.55,"height":2.35,"sill":0.25},
+    {"id":"W_FACADE_03","kind":"window","segment":11,"offset":0.50,"width":1.70,"height":2.35,"sill":0.25},
+    {"id":"W_WEST_01","kind":"window","segment":0,"offset":0.32,"width":2.80,"height":2.25,"sill":0.45},
+    {"id":"W_WEST_02","kind":"window","segment":0,"offset":0.70,"width":2.50,"height":2.25,"sill":0.45}
+  ],
+  "serviceLines":[
+    {"id":"BACK_LINE","origin":[-3.9,3.45],"rotationDeg":0,"modules":[
+      {"id":"BACK_TABLE_152","kind":"backCounter","length":1.52,"depth":0.70,"height":0.90,"confirmedCm":152},
+      {"id":"COFFEE_237","kind":"coffee","length":2.37,"depth":0.70,"height":0.90,"confirmedCm":237},
+      {"id":"EQUIP_125","kind":"equipment","length":1.25,"depth":0.70,"height":0.90,"confirmedCm":125},
+      {"id":"BACK_PREP_265","kind":"backCounter","length":2.65,"depth":0.70,"height":0.90,"confirmedCm":265},
+      {"id":"COLD_140","kind":"coldDisplay","length":1.40,"depth":0.70,"height":1.45,"confirmedCm":140}
+    ]},
+    {"id":"GUEST_LINE_A","origin":[-3.15,1.95],"rotationDeg":-8,"modules":[
+      {"id":"FRONT_RETURN_247","kind":"frontCounter","length":2.47,"depth":0.90,"height":0.92,"confirmedCm":247},
+      {"id":"DISPLAY_406","kind":"display","length":4.06,"depth":0.90,"height":1.18,"confirmedCm":406}
+    ]},
+    {"id":"GUEST_LINE_B","origin":[3.25,1.05],"rotationDeg":-23,"modules":[
+      {"id":"DISPLAY_180","kind":"display","length":1.80,"depth":0.90,"height":1.18,"confirmedCm":180},
+      {"id":"END_063","kind":"frontCounter","length":0.63,"depth":0.90,"height":0.92,"confirmedCm":63}
+    ]}
+  ],
+  "furnitureManifest":"./furniture-manifest.json",
+  "clearancesCm":{"minimumGeneral":91,"preferredMainAisle":122,"serviceFront":122,"accessibleRouteIntent":91},
+  "operations":["ENTRY","MENU / DECISION","DISPLAY","ORDER / PAY","WAIT","PICKUP","SEATING / EXIT"],
+  "palette":{"milk":"#f3ede2","cream":"#dfceb4","oak":"#b98957","olive":"#758267","coral":"#ce8c7f","charcoal":"#332f2b","brass":"#b99a61","glass":"#b8d9d7","floor":"#b79d7f"},
+  "lighting":{"intent":"3000K CRI 90+","scenes":["morning","day","evening","cleaning"],"certification":false},
+  "cameras":{"top":{"type":"ortho","position":[0,22,0.01],"target":[0,0,0]},"clearance":{"type":"ortho","position":[0,22,0.01],"target":[0,0,0]},"entry":{"type":"perspective","position":[0.2,1.65,-4.25],"target":[0.4,1.05,1.6],"fov":57},"hero":{"type":"perspective","position":[-5.8,1.7,-0.7],"target":[1.0,1.0,2.1],"fov":48},"lounge":{"type":"perspective","position":[5.9,1.65,-2.5],"target":[0.5,1.0,-2.2],"fov":52}}
+}
